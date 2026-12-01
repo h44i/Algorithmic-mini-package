@@ -16,7 +16,3 @@ python -m algopack.benchmark
 - `insertion_sort`, `merge_sort` — возвращают новый список, вход не меняют. Принимают `list`/`tuple`, иначе `TypeError`; несравнимые элементы тоже дают `TypeError`. Поддерживают пустой список, дубликаты, отрицательные числа, параметр `key` (бонус) и стабильны (бонус, проверено тестом).
 - `Stack` — `push`, `pop`, `peek`, `len`, `bool`. `pop`/`peek` на пустом стеке вызывают `EmptyStackError`.
 - `generators` — `random`, `sorted`, `reversed`, `nearly_sorted`, `duplicates`; параметр `seed` даёт воспроизводимый результат.
-
-## Ограничение рекурсии Python
-
-По умолчанию лимит глубины рекурсии равен 1000 (`sys.getrecursionlimit()`). При превышении возникает `RecursionError`. Для `gcd_rec` это не проблема: глубина растёт как $O(\log b)$. Для `merge_sort` глубина равна $\log_2 n$.
